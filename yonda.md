@@ -1,4 +1,4 @@
-## 29_7/16-7/22
+## 29 7/16-7/22
 Wii系のデバイスを使うやつ
 - [WiiFitからOSC飛ばしてopenFrameworksを動かす - Qiita](https://qiita.com/sanokazuya0306/items/89b1a4d0952d631c4059)
 - [macでwiiリモコンを使う - Qiita](https://qiita.com/tukiyo3/items/9c90827f9c96ad823099)
